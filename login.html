@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body { 
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: url('https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+        }
+        .ravi {
+            background-color: rgba(255, 255, 255, 0.9); 
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 18px 30px  white;
+            width: 400px;
+        }
+
+    input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+          label {
+            font-weight: bold;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color:blue;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div>
+        <div class="ravi">
+            <h2 style="text-align: center;">Login in</h2>
+    
+    <input type="text" placeholder="Enter you name" class="name"><br>
+    <input type="text" placeholder="Enter you username" class="username"><br>
+    <input type="password" placeholder="Enter you password" class="password"><br>
+    <input type="email" placeholder="Enter you email" class="email"><br>
+    <button onclick="login()">submit</button>
+    </div>
+    </div>
+</body>
+<script>
+    function login(){
+      const name="ravi";
+      const _name=document.querySelector(".name").value;
+      const username="ravish"
+      const user_name=document.querySelector(".username").value;
+      const password="123456";
+      const pass_word=document.querySelector(".password").value;
+      const email="ravishankargokul456@gmail.com";
+      const _email=document.querySelector(".email").value;
+
+
+     if(_name !==name ){
+        alert("enter correct name")
+         }    else if( user_name!==username){
+             alert("incorrect username")
+        }   else if(pass_word !==password){
+            alert("enter the correct password")
+        }
+        else if(_email !==email){
+            alert("enter correct email")
+        }
+        else{
+            alert("login successfully")
+            window.location.href = "./index/index.html";
+        }
+     } 
+
+        
+    
+    
+</script>
+</body>
+</html>
